@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hacking Notes Naveen — practical cybersecurity notes, labs, CTF writeups and cheat sheets.">
+<title>Hacking Notes Naveen | Cybersecurity Knowledge Base</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="index.html"><span class="brand-mark">HN</span><span><strong>Hacking Notes</strong><small>NAVEEN / KNOWLEDGE BASE</small></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <a class="nav-link active" href="#home" data-section="home"><span>⌂</span> Overview</a>
+  <a class="nav-link" href="#notes" data-section="notes"><span>▤</span> Security Notes</a>
+  <a class="nav-link" href="#labs" data-section="labs"><span>⌘</span> HackerSchool Labs <b class="nav-count">7</b></a>
+  <div class="side-label">KNOWLEDGE</div>
+  <a class="nav-link" href="#recon" data-section="recon"><span>⌕</span> Recon & Enumeration</a>
+  <a class="nav-link" href="#web" data-section="web"><span>⌁</span> Web Security</a>
+  <a class="nav-link" href="#linux" data-section="linux"><span>▱</span> Linux PrivEsc</a>
+  <a class="nav-link" href="#windows" data-section="windows"><span>▣</span> Windows & AD</a>
+  <a class="nav-link" href="#cheatsheets" data-section="cheatsheets"><span>⌗</span> Cheat Sheets</a>
+  <div class="sidebar-bottom">
+    <div class="side-label">CONNECT</div>
+    <a class="nav-link" href="https://www.linkedin.com/in/naveen-nallabothula-94ba11247/" target="_blank" rel="noreferrer"><span>↗</span> LinkedIn</a>
+    <a class="nav-link" href="https://naveen04050722.github.io/naveen-portfolio/" target="_blank" rel="noreferrer"><span>↗</span> Portfolio</a>
+    <div class="profile-mini"><div class="avatar">NN</div><div><strong>Naveen Nallabothula</strong><small>Cybersecurity Learner</small></div><span class="status-dot"></span></div>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">KNOWLEDGE BASE <span>/</span> <b id="crumb">OVERVIEW</b></div><div class="top-actions"><span class="live-dot"></span><span class="updated">PERSONAL NOTES · 2026</span><a class="top-link" href="https://naveen04050722.github.io/naveen-portfolio/" target="_blank" rel="noreferrer">My Portfolio ↗</a></div></header>
+  <section class="view active" id="home">
+    <div class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> PERSONAL CYBERSECURITY KNOWLEDGE BASE</div><h1>Hacking Notes<br><em>Naveen.</em></h1><p>Practical notes, lab walkthroughs, and field references for offensive security and defensive learning.</p><div class="hero-actions"><a class="btn primary" href="#labs">Explore my labs <span>↗</span></a><a class="btn secondary" href="https://www.linkedin.com/in/naveen-nallabothula-94ba11247/" target="_blank" rel="noreferrer">Connect on LinkedIn</a></div></div>
+      <div class="hero-art"><div class="orb"></div><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>naveen@kali:~</span></div><div class="terminal-body"><p><b>$</b> whoami</p><strong>naveen</strong><p><b>$</b> cat focus.txt</p><span>VAPT / SOC / SIEM</span><span>Web & Network Security</span><span>CTF Labs & Research</span><p class="cursor-line"><b>$</b> <i></i></p></div></div><div class="hero-tag">LEARN · TEST · DOCUMENT</div></div>
+    </div>
+    <div class="stats"><div><strong>05</strong><span>HTB MACHINES COMPLETED</span></div><div><strong>02</strong><span>UPLOADED LAB WRITEUPS</span></div><div><strong>08+</strong><span>KNOWLEDGE AREAS</span></div><div><strong>01</strong><span>GROWING KNOWLEDGE BASE</span></div></div>
+    <div class="section-heading"><div><div class="eyebrow">START EXPLORING</div><h2>Knowledge sections</h2></div><p>Organized references for repeatable learning.</p></div>
+    <div class="category-grid">
+      <a class="category-card" href="#recon"><span class="card-icon purple">⌕</span><h3>Reconnaissance</h3><p>Network discovery, DNS, directories, services and enumeration workflows.</p><b>Explore notes ↗</b></a>
+      <a class="category-card" href="#web"><span class="card-icon blue">⌁</span><h3>Web Security</h3><p>Web application testing, authentication, access control and vulnerability classes.</p><b>Explore notes ↗</b></a>
+      <a class="category-card" href="#linux"><span class="card-icon green">⌘</span><h3>Linux PrivEsc</h3><p>Linux enumeration, permissions, sudo, SUID and privilege escalation concepts.</p><b>Explore notes ↗</b></a>
+      <a class="category-card" href="#windows"><span class="card-icon orange">▣</span><h3>Windows & AD</h3><p>Windows host enumeration, SMB, Active Directory and security fundamentals.</p><b>Explore notes ↗</b></a>
+      <a class="category-card featured" href="#labs"><span class="card-icon yellow">⌘</span><h3>HackerSchool Labs</h3><p>Completed machine notes and uploaded CTF walkthroughs, collected in one place.</p><b>View completed labs ↗</b></a>
+      <a class="category-card" href="#cheatsheets"><span class="card-icon pink">⌗</span><h3>Cheat Sheets</h3><p>Quick command references and structured checklists for authorized lab work.</p><b>Explore notes ↗</b></a>
+    </div>
+    <div class="section-heading recent-head"><div><div class="eyebrow">LATEST DOCUMENTATION</div><h2>Recently added labs</h2></div><a href="#labs" class="text-link">All labs ↗</a></div>
+    <div class="recent-list"><a href="labs/paperwork.html"><span class="recent-icon">⌁</span><span><strong>Paperwork</strong><small>Audio steganography · Credential recovery · SSH</small></span><em>WRITEUP</em><b>↗</b></a><a href="labs/atom.html"><span class="recent-icon windows">▣</span><span><strong>Atom</strong><small>Windows · SMB · MS08-067 / MS17-010</small></span><em>WRITEUP</em><b>↗</b></a></div>
+    <footer>© 2026 Hacking Notes Naveen <span>Built for learning · Authorized labs only</span></footer>
+  </section>
+  <section class="view" id="labs">
+    <div class="page-intro"><div class="eyebrow">PRACTICAL LEARNING / MACHINE WRITEUPS</div><h1>HackerSchool <em>Labs</em></h1><p>Completed Hack The Box machines and lab reports. Only the machines listed as completed are shown here; additional machines can be added as you upload their notes.</p></div>
+    <div class="filter-row"><div class="filters"><button class="filter active" data-filter="all">All completed</button><button class="filter" data-filter="htb">Hack The Box</button><button class="filter" data-filter="writeup">Uploaded writeups</button><button class="filter" data-filter="windows">Windows</button></div><span class="result-count" id="labCount">06 LAB ENTRIES</span></div>
+    <div class="lab-grid" id="labGrid">
+      <a class="lab-card has-page" href="labs/paperwork.html" data-kind="htb writeup"><div class="lab-top"><span class="lab-type">HTB / WRITEUP</span><span class="lab-arrow">↗</span></div><div class="lab-symbol">⌁</div><h3>Paperwork</h3><p>Enumeration, audio steganography, password recovery, SSH access and privilege escalation.</p><div class="lab-tags"><span>Writeup available</span><span>Linux / Unix tools</span></div></a>
+      <a class="lab-card has-page" href="labs/atom.html" data-kind="writeup windows"><div class="lab-top"><span class="lab-type">WINDOWS / WRITEUP</span><span class="lab-arrow">↗</span></div><div class="lab-symbol windows">▣</div><h3>Atom</h3><p>SMB enumeration, MS08-067 analysis, Metasploit exploitation and SYSTEM access.</p><div class="lab-tags"><span>Writeup available</span><span>Windows</span></div></a>
+      <div class="lab-card" data-kind="htb"><div class="lab-top"><span class="lab-type">HACK THE BOX / COMPLETED</span><span class="lab-state">COMPLETED</span></div><div class="lab-symbol">◈</div><h3>Cohort</h3><p>Completed machine. Detailed walkthrough can be added when its document is uploaded.</p><div class="lab-tags"><span>Completed</span><span>Awaiting notes</span></div></div>
+      <div class="lab-card" data-kind="htb"><div class="lab-top"><span class="lab-type">HACK THE BOX / COMPLETED</span><span class="lab-state">COMPLETED</span></div><div class="lab-symbol">◉</div><h3>Management</h3><p>Completed machine. Detailed walkthrough can be added when its document is uploaded.</p><div class="lab-tags"><span>Completed</span><span>Awaiting notes</span></div></div>
+      <div class="lab-card" data-kind="htb"><div class="lab-top"><span class="lab-type">HACK THE BOX / COMPLETED</span><span class="lab-state">COMPLETED</span></div><div class="lab-symbol">⌘</div><h3>Enigma</h3><p>Completed machine. Detailed walkthrough can be added when its document is uploaded.</p><div class="lab-tags"><span>Completed</span><span>Awaiting notes</span></div></div>
+      <div class="lab-card" data-kind="htb"><div class="lab-top"><span class="lab-type">HACK THE BOX / COMPLETED</span><span class="lab-state">COMPLETED</span></div><div class="lab-symbol">⎔</div><h3>Connected</h3><p>Completed machine. Detailed walkthrough can be added when its document is uploaded.</p><div class="lab-tags"><span>Completed</span><span>Awaiting notes</span></div></div>
+    </div>
+    <div class="callout"><strong>Next upload</strong><p>Upload the Cohort, Management, Enigma and Connected documents to turn their entries into full step-by-step writeups with screenshots.</p></div>
+    <footer>© 2026 Hacking Notes Naveen <span>HackerSchool Labs</span></footer>
+  </section>
+  <section class="view" id="notes"><div class="page-intro"><div class="eyebrow">REFERENCE LIBRARY</div><h1>Security <em>Notes</em></h1><p>A growing library of practical cybersecurity notes. Add your own study material and lab observations here.</p></div><div class="note-grid"><article class="note-card"><span>01 / METHODOLOGY</span><h3>Penetration Testing Workflow</h3><p>Scope → Reconnaissance → Enumeration → Vulnerability analysis → Validation → Reporting.</p></article><article class="note-card"><span>02 / OPERATIONS</span><h3>SOC Fundamentals</h3><p>Understand events, alerts, incidents, triage, escalation and evidence preservation.</p></article><article class="note-card"><span>03 / DOCUMENTATION</span><h3>Lab Note Template</h3><p>Record objective, scope, commands, observations, evidence, impact and remediation.</p></article></div></section>
+  <section class="view" id="recon"><div class="page-intro"><div class="eyebrow">DISCOVERY & ENUMERATION</div><h1>Reconnaissance <em>& Enumeration</em></h1><p>Structured starting points for authorized network and service assessments.</p></div><div class="note-grid"><article class="note-card"><span>NMAP / NETWORK</span><h3>Service discovery</h3><pre><code>nmap -sC -sV &lt;TARGET&gt;
+nmap -p- --min-rate 2000 &lt;TARGET&gt;
+nmap -sU --top-ports 100 &lt;TARGET&gt;</code></pre></article><article class="note-card"><span>WEB / CONTENT</span><h3>Directory discovery</h3><pre><code>gobuster dir -u https://&lt;TARGET&gt;/
+-w /path/to/wordlist.txt</code></pre></article><article class="note-card"><span>ENUMERATION</span><h3>Record findings</h3><p>Capture open ports, service versions, hostnames, web paths, authentication surfaces and evidence.</p></article></div></section>
+  <section class="view" id="web"><div class="page-intro"><div class="eyebrow">APPLICATION SECURITY</div><h1>Web <em>Security</em></h1><p>Study areas for systematic web application testing.</p></div><div class="topic-list"><div><b>01</b><span><strong>Authentication</strong><small>Login flows, password reset, session handling and MFA logic.</small></span></div><div><b>02</b><span><strong>Access control</strong><small>Authorization checks, IDOR and privilege boundary validation.</small></span></div><div><b>03</b><span><strong>Injection</strong><small>SQL injection, command injection, template injection and input handling.</small></span></div><div><b>04</b><span><strong>Client-side security</strong><small>XSS, CSRF, DOM behavior, CORS and browser-side trust boundaries.</small></span></div><div><b>05</b><span><strong>Burp Suite workflow</strong><small>Proxy, HTTP history, Repeater, Intruder and evidence capture.</small></span></div></div></section>
+  <section class="view" id="linux"><div class="page-intro"><div class="eyebrow">LOCAL PRIVILEGE ESCALATION</div><h1>Linux <em>PrivEsc</em></h1><p>Enumeration checklist for authorized Linux lab systems.</p></div><div class="note-grid"><article class="note-card"><span>HOST ENUMERATION</span><h3>System context</h3><pre><code>id
+hostname
+uname -a
+cat /etc/os-release
+sudo -l</code></pre></article><article class="note-card"><span>FILES & PERMISSIONS</span><h3>Permission review</h3><pre><code>find / -perm -4000 -type f 2>/dev/null
+getcap -r / 2>/dev/null
+ls -la</code></pre></article><article class="note-card"><span>SCHEDULED TASKS</span><h3>Services & jobs</h3><pre><code>systemctl list-timers
+crontab -l
+ps aux</code></pre></article></div></section>
+  <section class="view" id="windows"><div class="page-intro"><div class="eyebrow">WINDOWS SECURITY</div><h1>Windows <em>& Active Directory</em></h1><p>Windows host enumeration, SMB and directory-service study notes.</p></div><div class="note-grid"><article class="note-card"><span>HOST ENUMERATION</span><h3>Windows context</h3><pre><code>whoami /all
+systeminfo
+ipconfig /all
+net user
+net localgroup</code></pre></article><article class="note-card"><span>SMB / NETWORK</span><h3>Service review</h3><pre><code>nmap -p 135,139,445 -sC -sV &lt;TARGET&gt;
+smbclient -L //&lt;TARGET&gt; -N</code></pre></article><article class="note-card"><span>ACTIVE DIRECTORY</span><h3>Domain discovery</h3><p>Document domain context, users, groups, hosts, trusts, permissions and authentication paths.</p></article></div><div class="callout"><strong>Related lab</strong><p><a href="labs/atom.html">Open the Atom Windows writeup ↗</a></p></div></section>
+  <section class="view" id="cheatsheets"><div class="page-intro"><div class="eyebrow">QUICK REFERENCES</div><h1>Cheat <em>Sheets</em></h1><p>Short command references for authorized lab environments.</p></div><div class="note-grid"><article class="note-card"><span>NETWORK</span><h3>Nmap</h3><pre><code>nmap -sC -sV &lt;TARGET&gt;
+nmap -p- &lt;TARGET&gt;
+nmap -p 445 --script vuln &lt;TARGET&gt;</code></pre></article><article class="note-card"><span>WEB</span><h3>HTTP inspection</h3><pre><code>curl -i https://&lt;TARGET&gt;
+whatweb https://&lt;TARGET&gt;
+gobuster dir -u https://&lt;TARGET&gt; -w &lt;WORDLIST&gt;</code></pre></article><article class="note-card"><span>SSH</span><h3>Key permissions</h3><pre><code>chmod 600 id_rsa
+ssh -i id_rsa user@&lt;TARGET&gt;</code></pre></article></div></section>
+</main>
+</div>
+<script src="script.js"></script>
+</body></html>
