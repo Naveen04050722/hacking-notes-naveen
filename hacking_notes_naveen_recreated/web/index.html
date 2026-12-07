@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hacking Notes Naveen — cybersecurity notes, lab writeups and cheat sheets.">
+<title>Web | Hacking Notes Naveen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css"></head><body><div class="app-shell">
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><span class="brand-mark">HN</span><span><strong>Hacking Notes</strong><small>NAVEEN / KNOWLEDGE BASE</small></span></a>
+<div class="side-label">WORKSPACE</div><a class="nav-link " href="../index.html"><span>⌂</span> Overview</a><a class="nav-link " href="../cheat-sheets/"><span>⌗</span>Cheat Sheets</a><a class="nav-link " href="../cheat-sheets/reconnaissance-enumeration/"><span>⌕</span>Recon & Enumeration</a><a class="nav-link " href="../cheat-sheets/web-vulnerabilities/"><span>⌁</span>Web Vulnerabilities</a><a class="nav-link active" href="../web/"><span>⌘</span>Web</a><a class="nav-link " href="../privesc/"><span>▱</span>Privilege Escalation</a><a class="nav-link " href="../active-directory/"><span>▣</span>Active Directory</a><a class="nav-link " href="../hackthebox/"><span>◈</span>Hack The Box</a><a class="nav-link " href="../ports-and-services/"><span>⇄</span>Ports & Services</a><a class="nav-link " href="../hacking-wifi/"><span>⌁</span>Hacking Wi-Fi</a><a class="nav-link " href="../useful-resources/"><span>↗</span>Useful Resources</a>
+<div class="sidebar-bottom"><div class="side-label">CONNECT</div>
+<a class="nav-link" href="https://www.linkedin.com/in/naveen-nallabothula-94ba11247/" target="_blank" rel="noopener noreferrer"><span>↗</span> LinkedIn</a>
+<a class="nav-link" href="https://naveen04050722.github.io/naveen-portfolio/" target="_blank" rel="noopener noreferrer"><span>↗</span> Portfolio</a>
+<div class="profile-mini"><div class="avatar">NN</div><div><strong>Naveen Nallabothula</strong><small>Cybersecurity Learner</small></div><span class="status-dot"></span></div></div></aside>
+<main class="main"><header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">KNOWLEDGE BASE <span>/</span> <b>WEB</b></div><div class="top-actions"><span class="live-dot"></span><span class="updated">PERSONAL NOTES · 2026</span><a class="top-link" href="https://naveen04050722.github.io/naveen-portfolio/" target="_blank" rel="noopener noreferrer">My Portfolio ↗</a></div></header>
+<section class="view active"><div class="page-intro"><div class="eyebrow">WEB APPLICATION SECURITY</div><h1>Web <em>Testing</em></h1><p>A practical workflow for assessing web applications in an explicitly authorized scope.</p></div>
+<div class="note-grid">
+<article class="note-card"><span>REFERENCE</span><h3>1 / Map the application</h3><p>Browse the application, record routes, parameters, roles and state-changing actions.</p><pre><code>Burp Suite → Proxy → HTTP history
+curl -i https://&lt;TARGET&gt;/</code></pre></article>
+<article class="note-card"><span>REFERENCE</span><h3>2 / Review identity & access</h3><p>Compare anonymous, normal-user and privileged behavior. Test object-level authorization.</p><pre><code>Record role → request → expected access → observed access</code></pre></article>
+<article class="note-card"><span>REFERENCE</span><h3>3 / Test input handling</h3><p>Review server-side and client-side input paths, validation, encoding and output contexts.</p><pre><code>Use Repeater to vary one parameter at a time</code></pre></article>
+<article class="note-card"><span>REFERENCE</span><h3>4 / Document evidence</h3><p>Keep reproducible requests, responses, impact and remediation notes.</p><pre><code>Finding: &lt;TITLE&gt;
+Endpoint: &lt;PATH&gt;
+Evidence: &lt;REQUEST/RESPONSE&gt;
+Impact: &lt;IMPACT&gt;</code></pre></article>
+</div><footer>© 2026 Hacking Notes Naveen <span>Built for learning · Authorized labs only</span></footer></section></main></div>
+<script>document.getElementById('menuBtn')?.addEventListener('click',()=>document.getElementById('sidebar')?.classList.toggle('open'));</script>
+</body></html>
