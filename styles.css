@@ -182,77 +182,10 @@ td{color:var(--soft)}
 
 /* ── Callout ── */
 .callout{margin-top:22px;padding:16px 18px;border:1px solid #35462b;border-left:3px solid var(--green);background:#131a14;border-radius:5px}
-.callout strong{font-size:11px;color:var(--green)}
+.callout strong{font-size:11px;color:var(--green);display:block;margin-top:10px}
+.callout strong:first-child{margin-top:0}
 .callout p{font-size:11px;color:#a8b1bd;line-height:1.7;margin:6px 0 0}
 .callout a{color:var(--green)}
-
-/* ── Filter row (writeups index) ── */
-.filter-row{display:flex;justify-content:space-between;align-items:center;margin:24px 0 17px}
-.filters{display:flex;gap:7px;flex-wrap:wrap}
-.filter{border:1px solid var(--line);background:#11161e;color:#9ca7b7;padding:8px 12px;border-radius:5px;font:10px var(--mono);cursor:pointer}
-.filter.active,.filter:hover{background:#26331e;color:var(--green);border-color:#526b3b}
-.result-count{font:9px var(--mono);color:#778397;letter-spacing:1px}
-
-/* ── Lab / writeup grid ── */
-.lab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.lab-card{min-height:220px;padding:19px;background:#11161e;border:1px solid var(--line);border-radius:8px;transition:.2s;display:block}
-.lab-card:hover{border-color:#63794b;transform:translateY(-2px)}
-.lab-top{display:flex;justify-content:space-between;align-items:center}
-.lab-type{font:9px var(--mono);color:#8490a2;letter-spacing:.8px}
-.lab-arrow{color:var(--green)}
-.lab-state{font:8px var(--mono);color:var(--green);background:#27351f;padding:4px 6px;border-radius:3px}
-.lab-symbol{font-size:24px;color:var(--green);margin:19px 0 8px;font-family:var(--mono)}
-.lab-symbol.windows{color:var(--blue)}
-.lab-card h3{font-size:17px;margin:0 0 7px}
-.lab-card p{font-size:10px;line-height:1.7;color:#929dad;min-height:48px}
-.lab-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
-.lab-tags span,.chips span{font:8px var(--mono);color:#a9b4c3;border:1px solid #303a47;padding:5px 7px;border-radius:4px}
-
-/* ── Notes / deep-dive ── */
-.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
-.note-card{background:#11161e;border:1px solid var(--line);border-radius:8px;padding:20px}
-.note-card>span{font:9px var(--mono);color:var(--green);letter-spacing:1px}
-.note-card h3{font-size:15px;margin:12px 0}
-.note-card p{color:#9aa5b5;font-size:11px;line-height:1.8}
-.note-card pre{margin-top:15px}
-.topic-list{margin-top:25px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.topic-list>div{display:flex;gap:20px;padding:19px;border-bottom:1px solid var(--line)}
-.topic-list>div:last-child{border:0}
-.topic-list>b,.topic-list>div>b{font:11px var(--mono);color:var(--green)}
-.topic-list strong,.topic-list small{display:block}
-.topic-list strong{font-size:12px}
-.topic-list small{font-size:10px;color:var(--muted);margin-top:5px}
-
-/* ── Page head ── */
-.page-head{padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:28px}
-.page-head h1{font-size:42px;letter-spacing:-2px;margin:12px 0}
-.page-head .lead{font-size:12px;line-height:1.8;color:#a2adbd;max-width:800px}
-.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}
-
-/* ── Doc sections (deep-dive pages) ── */
-.doc-section{max-width:850px;margin:0 0 34px}
-.doc-section h2{font-size:19px;margin:25px 0 12px;letter-spacing:-.4px}
-.doc-section p,.doc-section li{font-size:12px;line-height:1.85;color:#aab4c1}
-.doc-section ul{padding-left:20px}
-.doc-section li{list-style:disc;margin-bottom:.3rem}
-.doc-section figure{margin:20px 0 24px;padding:10px;background:#10151c;border:1px solid var(--line);border-radius:7px}
-.doc-section figure img{display:block;max-width:100%;max-height:500px;object-fit:contain;margin:auto;border-radius:4px}
-.doc-section figcaption{font:9px var(--mono);color:#8793a3;padding:10px 4px 2px}
-.doc-section .callout{margin:20px 0}
-.doc-section .callout p{margin-bottom:0}
-
-/* ── Method / sources (new notes rebuild) ── */
-.method-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin-bottom:1rem}
-.method-step{padding:.65rem .75rem;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--panel2)}
-.method-num{display:block;font-family:var(--mono);font-size:.58rem;color:var(--green);margin-bottom:.2rem}
-.method-step strong{display:block;font-size:.8rem;font-weight:650;margin-bottom:.2rem}
-.method-step p{font-size:.7rem;line-height:1.5;color:var(--muted)}
-.source-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;margin-top:1rem}
-.source-col h4{font-size:.72rem;font-weight:650;letter-spacing:.04em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem}
-.source-col ul{display:grid;gap:.22rem}
-.source-col li{font-size:.72rem;line-height:1.5;color:var(--muted)}
-.source-col a{color:var(--green);font-weight:500}
-.source-col a:hover{text-decoration:underline;text-underline-offset:2px}
 
 /* ── Footer ── */
 footer{display:flex;justify-content:space-between;color:#697486;font:9px var(--mono);letter-spacing:.5px;padding:32px 0 10px}
@@ -263,9 +196,7 @@ footer span{color:var(--green)}
   .view{padding:30px 25px}
   .topbar{padding:0 25px}
   .hero{padding:40px 35px}
-  .category-grid,.lab-grid,.note-grid{grid-template-columns:repeat(2,1fr)}
-  .method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .category-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:760px){
   .sidebar{transform:translateX(-100%);transition:.25s;width:260px;box-shadow:15px 0 50px rgba(0,0,0,.5)}
@@ -286,12 +217,8 @@ footer span{color:var(--green)}
   .stats>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .section-heading{align-items:start;gap:10px}
   .section-heading>p{max-width:130px;text-align:right}
-  .category-grid,.lab-grid,.note-grid,.method-grid,.source-grid{grid-template-columns:1fr}
+  .category-grid{grid-template-columns:1fr}
   .category-card{min-height:160px}
-  .page-intro h1{font-size:34px}
-  .filter-row{align-items:flex-start;gap:12px;flex-direction:column}
-  .result-count{align-self:flex-end}
   footer{gap:10px;flex-direction:column}
-  .doc-section figure{padding:6px}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
